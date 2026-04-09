@@ -20,9 +20,9 @@ Hệ thống tự động hóa việc tóm tắt và đánh giá rủi ro Pull R
 - Tích hợp gửi thông báo đa kênh kèm nhãn phân loại rủi ro (High/Medium/Low).
 
 ## Links
-- Prototype: [https://claude.site/artifacts/xxx](https://claude.site/artifacts/xxx)
+- Prototype: [RepoCode](https://github.com/baeGil/lab_6_hackathon.git)
 - Prompt test log: xem file `prototype/prompt-tests.md`
-- Video demo (backup): [https://drive.google.com/xxx](https://drive.google.com/xxx)
+- Video demo (backup): [Link Demo](https://drive.google.com/file/d/1JUjRvzjEyiQOX874nw_pGUVXeyxgdjyb/view?usp=drive_link)
 
 ## Tools
 - **UI**: Next.js, Shadcn/UI, Lucide Icons.
